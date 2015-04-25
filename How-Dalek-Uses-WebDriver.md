@@ -1,5 +1,3 @@
-# How Dalek Uses WebDriver
-
 This document describes which components are involved in making WebDriver work for Dalek.
 
 Dalek uses [WD.js](http://admc.io/wd/) as the WebDriver client. Drivers (e.g. [dalek-driver-phantomjs](https://github.com/dalekjs/dalek-driver-phantomjs), [dalek-driver-chrome](https://github.com/dalekjs/dalek-driver-chrome)) are used to start WebDriver servers for their browsers.

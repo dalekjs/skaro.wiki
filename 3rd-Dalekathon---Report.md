@@ -52,7 +52,7 @@ Tests can be run through gulp: `gulp test`
 
 ---
 
-We decided that no package (skaro, dalek-driver-*, etc) will have its own documentation, but rather provide the necessary information in a standardized form. A "cronjob" will scour npm for packages with the appropriate tags and assemble the raw docs in the dalek-docs-raw package. Another "cronjob" will generate HTML from the information collected in the raw docs package. This should allow us to
+We decided that no package (skaro, dalek-driver-*, etc) will have its own documentation, but rather provide the necessary information in a standardized form. A "cronjob" will scour npm for packages with the appropriate tags and assemble the raw docs in the [dalek-docs](https://github.com/dalekjs/dalek-docs/) package. Another "cronjob" will generate HTML from the information collected in the raw docs package. This should allow us to
 
 1. provide the docs for third party plugins right on dalek.com (aiding discovery, hopefully mitigating name conflicts)
 2. investigate how local plugins (i.e. not published to npm) and the raw docs can be used to create project specific docs for the testing framework - we expect many plugins will be written, and want to make it *simple* for QA and devs to figure out their testing infrastructure.

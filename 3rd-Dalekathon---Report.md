@@ -1,4 +1,6 @@
-The third Dalekathon™ is over. We spent 5 days in Hamburg (Germany) and got a couple of things done. The next (fourth) Dalekathon™ is planned for June 4th - 7th.
+The third Dalekathon™ is over. We spent 5 days in Hamburg (Germany) and got a couple of things done. 
+
+The next (fourth) Dalekathon™ is planned for June 4th - 7th. It is going to take place in Cologne (Germany) or remote (virtual office via Google Hangouts).
 
 ---
 
